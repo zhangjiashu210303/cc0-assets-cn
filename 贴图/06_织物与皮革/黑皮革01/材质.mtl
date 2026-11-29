@@ -1,0 +1,12 @@
+# 黑皮革01 通用材质（OBJ/MTL，任意引擎可读）
+newmtl 黑皮革01
+Ka 1.000 1.000 1.000
+Kd 1.000 1.000 1.000
+Ks 0.000 0.000 0.000
+d 1.0
+illum 2
+map_Kd 黑皮革01_漫反射_1K.jpg
+norm 黑皮革01_法线GL_1K.jpg
+map_Bump -bm 1.000 黑皮革01_法线GL_1K.jpg
+# roughness: 黑皮革01_粗糙度_1K.jpg（MTL 无标准槽位，引擎导入后手动接入）
+# displacement: 黑皮革01_置换_1K.jpg（MTL 无标准槽位，引擎导入后手动接入）
