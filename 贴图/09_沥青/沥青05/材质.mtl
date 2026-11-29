@@ -1,0 +1,13 @@
+# 沥青05 通用材质（OBJ/MTL，任意引擎可读）
+newmtl 沥青05
+Ka 1.000 1.000 1.000
+Kd 1.000 1.000 1.000
+Ks 0.000 0.000 0.000
+d 1.0
+illum 2
+map_Kd 沥青05_漫反射_1K.jpg
+norm 沥青05_法线GL_1K.jpg
+map_Bump -bm 1.000 沥青05_法线GL_1K.jpg
+map_Ka 沥青05_环境光遮蔽_1K.jpg
+# roughness: 沥青05_粗糙度_1K.jpg（MTL 无标准槽位，引擎导入后手动接入）
+# displacement: 沥青05_置换_1K.jpg（MTL 无标准槽位，引擎导入后手动接入）

@@ -1,0 +1,13 @@
+# 芦苇屋顶03 通用材质（OBJ/MTL，任意引擎可读）
+newmtl 芦苇屋顶03
+Ka 1.000 1.000 1.000
+Kd 1.000 1.000 1.000
+Ks 0.000 0.000 0.000
+d 1.0
+illum 2
+map_Kd 芦苇屋顶03_漫反射_1K.jpg
+norm 芦苇屋顶03_法线GL_1K.jpg
+map_Bump -bm 1.000 芦苇屋顶03_法线GL_1K.jpg
+map_Ka 芦苇屋顶03_环境光遮蔽_1K.jpg
+# roughness: 芦苇屋顶03_粗糙度_1K.jpg（MTL 无标准槽位，引擎导入后手动接入）
+# displacement: 芦苇屋顶03_置换_1K.jpg（MTL 无标准槽位，引擎导入后手动接入）

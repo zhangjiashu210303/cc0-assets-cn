@@ -1,0 +1,12 @@
+# 花纹钢板008D 通用材质（OBJ/MTL，任意引擎可读）
+newmtl 花纹钢板008D
+Ka 1.000 1.000 1.000
+Kd 1.000 1.000 1.000
+Ks 0.000 0.000 0.000
+d 1.0
+illum 2
+map_Kd 花纹钢板008D_漫反射_1K.jpg
+norm 花纹钢板008D_法线GL_1K.jpg
+map_Bump -bm 1.000 花纹钢板008D_法线GL_1K.jpg
+# roughness: 花纹钢板008D_粗糙度_1K.jpg（MTL 无标准槽位，引擎导入后手动接入）
+# displacement: 花纹钢板008D_置换_1K.jpg（MTL 无标准槽位，引擎导入后手动接入）

@@ -1,0 +1,12 @@
+# 道路015A 通用材质（OBJ/MTL，任意引擎可读）
+newmtl 道路015A
+Ka 1.000 1.000 1.000
+Kd 1.000 1.000 1.000
+Ks 0.000 0.000 0.000
+d 1.0
+illum 2
+map_Kd 道路015A_漫反射_1K.jpg
+norm 道路015A_法线GL_1K.jpg
+map_Bump -bm 1.000 道路015A_法线GL_1K.jpg
+# roughness: 道路015A_粗糙度_1K.jpg（MTL 无标准槽位，引擎导入后手动接入）
+# displacement: 道路015A_置换_1K.jpg（MTL 无标准槽位，引擎导入后手动接入）

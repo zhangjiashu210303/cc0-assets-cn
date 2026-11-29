@@ -1,0 +1,13 @@
+# 聚苯乙烯 通用材质（OBJ/MTL，任意引擎可读）
+newmtl 聚苯乙烯
+Ka 1.000 1.000 1.000
+Kd 1.000 1.000 1.000
+Ks 0.000 0.000 0.000
+d 1.0
+illum 2
+map_Kd 聚苯乙烯_漫反射_1K.jpg
+norm 聚苯乙烯_法线GL_1K.jpg
+map_Bump -bm 1.000 聚苯乙烯_法线GL_1K.jpg
+map_Ka 聚苯乙烯_环境光遮蔽_1K.jpg
+# roughness: 聚苯乙烯_粗糙度_1K.jpg（MTL 无标准槽位，引擎导入后手动接入）
+# displacement: 聚苯乙烯_置换_1K.jpg（MTL 无标准槽位，引擎导入后手动接入）
