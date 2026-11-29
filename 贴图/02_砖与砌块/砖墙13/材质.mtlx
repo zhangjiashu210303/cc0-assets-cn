@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<materialx version="1.38" colorspace="lin_rec709">
+  <image name="img_base" type="color3">
+    <input name="file" type="filename" value="砖墙13_漫反射_1K.jpg"/>
+  </image>
+  <image name="img_rough" type="float">
+    <input name="file" type="filename" value="砖墙13_粗糙度_1K.jpg"/>
+  </image>
+  <image name="img_ao" type="float">
+    <input name="file" type="filename" value="砖墙13_环境光遮蔽_1K.jpg"/>
+  </image>
+  <image name="img_height" type="float">
+    <input name="file" type="filename" value="砖墙13_置换_1K.jpg"/>
+  </image>
+  <image name="img_nor" type="vector3">
+    <input name="file" type="filename" value="砖墙13_法线GL_1K.jpg"/>
+  </image>
+  <normalmap name="nm" type="vector3">
+    <input name="in" type="vector3" nodename="img_nor"/>
+    <input name="scale" type="float" value="1.0"/>
+  </normalmap>
+  <standard_surface name="SR_砖墙13" type="surfaceshader">
+    <input name="base" type="float" value="1.0"/>
+    <input name="metalness" type="float" value="0.0"/>
+    <input name="base_color" type="color3" nodename="img_base"/>
+    <input name="specular_roughness" type="float" nodename="img_rough"/>
+    <input name="normal" type="vector3" nodename="nm"/>
+  </standard_surface>
+  <surfacematerial name="M_砖墙13" type="material">
+    <input name="surfaceshader" type="surfaceshader" nodename="SR_砖墙13"/>
+  </surfacematerial>
+</materialx>

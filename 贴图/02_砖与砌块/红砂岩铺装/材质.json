@@ -1,0 +1,38 @@
+{
+ "名称": "红砂岩铺装",
+ "name": "红砂岩铺装",
+ "英文原名": "Red Sandstone Pavement",
+ "类别": "02_砖与砌块",
+ "来源": "Poly Haven",
+ "分辨率": "1024x1024",
+ "通道文件": {
+  "漫反射": "红砂岩铺装_漫反射_1K.jpg",
+  "法线GL": "红砂岩铺装_法线GL_1K.jpg",
+  "粗糙度": "红砂岩铺装_粗糙度_1K.jpg",
+  "环境光遮蔽": "红砂岩铺装_环境光遮蔽_1K.jpg",
+  "置换": "红砂岩铺装_置换_1K.jpg"
+ },
+ "PBR参数": {
+  "metalness": 0.0,
+  "roughness": "见粗糙度贴图",
+  "normalScale": 1.0,
+  "occlusionStrength": 1.0,
+  "displacementScale": 0.02
+ },
+ "引擎导入": {
+  "Blender": "直接拖入 材质.gltf，或 文件→导入→glTF 2.0",
+  "Unreal": "导入 材质.gltf（内置 glTF 导入器），法线贴图取消 sRGB",
+  "Unity": "用 glTFast 导入 材质.gltf，材质自动生成",
+  "three.js": "new GLTFLoader().load('材质.gltf', g => scene.add(g.scene))",
+  "Maya/Arnold": "导入 材质.mtlx（MaterialX 标准材质）",
+  "3ds Max/C4D": "用 平面.obj + 材质.mtl"
+ },
+ "文件": {
+  "glTF": "材质.gltf",
+  "OBJ": "平面.obj",
+  "MTL": "材质.mtl",
+  "MaterialX": "材质.mtlx",
+  "说明": "材质.json"
+ },
+ "备注": "材质.json 为纯描述文件，供自建导入脚本读取"
+}
