@@ -1,0 +1,13 @@
+# 斜向拼花 通用材质（OBJ/MTL，任意引擎可读）
+newmtl 斜向拼花
+Ka 1.000 1.000 1.000
+Kd 1.000 1.000 1.000
+Ks 0.000 0.000 0.000
+d 1.0
+illum 2
+map_Kd 斜向拼花_漫反射_1K.jpg
+norm 斜向拼花_法线GL_1K.jpg
+map_Bump -bm 1.000 斜向拼花_法线GL_1K.jpg
+map_Ka 斜向拼花_环境光遮蔽_1K.jpg
+# roughness: 斜向拼花_粗糙度_1K.jpg（MTL 无标准槽位，引擎导入后手动接入）
+# displacement: 斜向拼花_置换_1K.jpg（MTL 无标准槽位，引擎导入后手动接入）

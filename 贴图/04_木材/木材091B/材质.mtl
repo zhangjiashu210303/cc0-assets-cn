@@ -1,0 +1,12 @@
+# 木材091B 通用材质（OBJ/MTL，任意引擎可读）
+newmtl 木材091B
+Ka 1.000 1.000 1.000
+Kd 1.000 1.000 1.000
+Ks 0.000 0.000 0.000
+d 1.0
+illum 2
+map_Kd 木材091B_漫反射_1K.jpg
+norm 木材091B_法线GL_1K.jpg
+map_Bump -bm 1.000 木材091B_法线GL_1K.jpg
+# roughness: 木材091B_粗糙度_1K.jpg（MTL 无标准槽位，引擎导入后手动接入）
+# displacement: 木材091B_置换_1K.jpg（MTL 无标准槽位，引擎导入后手动接入）

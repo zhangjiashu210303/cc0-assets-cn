@@ -1,0 +1,13 @@
+# 草小径02 通用材质（OBJ/MTL，任意引擎可读）
+newmtl 草小径02
+Ka 1.000 1.000 1.000
+Kd 1.000 1.000 1.000
+Ks 0.000 0.000 0.000
+d 1.0
+illum 2
+map_Kd 草小径02_漫反射_1K.jpg
+norm 草小径02_法线GL_1K.jpg
+map_Bump -bm 1.000 草小径02_法线GL_1K.jpg
+map_Ka 草小径02_环境光遮蔽_1K.jpg
+# roughness: 草小径02_粗糙度_1K.jpg（MTL 无标准槽位，引擎导入后手动接入）
+# displacement: 草小径02_置换_1K.jpg（MTL 无标准槽位，引擎导入后手动接入）
