@@ -1,0 +1,13 @@
+# 沙02 通用材质（OBJ/MTL，任意引擎可读）
+newmtl 沙02
+Ka 1.000 1.000 1.000
+Kd 1.000 1.000 1.000
+Ks 0.000 0.000 0.000
+d 1.0
+illum 2
+map_Kd 沙02_漫反射_1K.jpg
+norm 沙02_法线GL_1K.jpg
+map_Bump -bm 1.000 沙02_法线GL_1K.jpg
+map_Ka 沙02_环境光遮蔽_1K.jpg
+# roughness: 沙02_粗糙度_1K.jpg（MTL 无标准槽位，引擎导入后手动接入）
+# displacement: 沙02_置换_1K.jpg（MTL 无标准槽位，引擎导入后手动接入）

@@ -1,0 +1,13 @@
+# 树叶森林地面 通用材质（OBJ/MTL，任意引擎可读）
+newmtl 树叶森林地面
+Ka 1.000 1.000 1.000
+Kd 1.000 1.000 1.000
+Ks 0.000 0.000 0.000
+d 1.0
+illum 2
+map_Kd 树叶森林地面_漫反射_1K.jpg
+norm 树叶森林地面_法线GL_1K.jpg
+map_Bump -bm 1.000 树叶森林地面_法线GL_1K.jpg
+map_Ka 树叶森林地面_环境光遮蔽_1K.jpg
+# roughness: 树叶森林地面_粗糙度_1K.jpg（MTL 无标准槽位，引擎导入后手动接入）
+# displacement: 树叶森林地面_置换_1K.jpg（MTL 无标准槽位，引擎导入后手动接入）

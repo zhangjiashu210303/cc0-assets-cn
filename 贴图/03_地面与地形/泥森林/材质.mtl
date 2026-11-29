@@ -1,0 +1,13 @@
+# 泥森林 通用材质（OBJ/MTL，任意引擎可读）
+newmtl 泥森林
+Ka 1.000 1.000 1.000
+Kd 1.000 1.000 1.000
+Ks 0.000 0.000 0.000
+d 1.0
+illum 2
+map_Kd 泥森林_漫反射_1K.jpg
+norm 泥森林_法线GL_1K.jpg
+map_Bump -bm 1.000 泥森林_法线GL_1K.jpg
+map_Ka 泥森林_环境光遮蔽_1K.jpg
+# roughness: 泥森林_粗糙度_1K.jpg（MTL 无标准槽位，引擎导入后手动接入）
+# displacement: 泥森林_置换_1K.jpg（MTL 无标准槽位，引擎导入后手动接入）
