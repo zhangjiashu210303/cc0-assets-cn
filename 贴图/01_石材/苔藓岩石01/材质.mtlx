@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<materialx version="1.38" colorspace="lin_rec709">
+  <image name="img_base" type="color3">
+    <input name="file" type="filename" value="苔藓岩石01_漫反射_1K.jpg"/>
+  </image>
+  <image name="img_rough" type="float">
+    <input name="file" type="filename" value="苔藓岩石01_粗糙度_1K.jpg"/>
+  </image>
+  <image name="img_ao" type="float">
+    <input name="file" type="filename" value="苔藓岩石01_环境光遮蔽_1K.jpg"/>
+  </image>
+  <image name="img_height" type="float">
+    <input name="file" type="filename" value="苔藓岩石01_置换_1K.jpg"/>
+  </image>
+  <standard_surface name="SR_苔藓岩石01" type="surfaceshader">
+    <input name="base" type="float" value="1.0"/>
+    <input name="metalness" type="float" value="0.0"/>
+    <input name="base_color" type="color3" nodename="img_base"/>
+    <input name="specular_roughness" type="float" nodename="img_rough"/>
+  </standard_surface>
+  <surfacematerial name="M_苔藓岩石01" type="material">
+    <input name="surfaceshader" type="surfaceshader" nodename="SR_苔藓岩石01"/>
+  </surfacematerial>
+</materialx>

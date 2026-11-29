@@ -1,0 +1,13 @@
+# 鹅卵石地板08 通用材质（OBJ/MTL，任意引擎可读）
+newmtl 鹅卵石地板08
+Ka 1.000 1.000 1.000
+Kd 1.000 1.000 1.000
+Ks 0.000 0.000 0.000
+d 1.0
+illum 2
+map_Kd 鹅卵石地板08_漫反射_1K.jpg
+norm 鹅卵石地板08_法线GL_1K.jpg
+map_Bump -bm 1.000 鹅卵石地板08_法线GL_1K.jpg
+map_Ka 鹅卵石地板08_环境光遮蔽_1K.jpg
+# roughness: 鹅卵石地板08_粗糙度_1K.jpg（MTL 无标准槽位，引擎导入后手动接入）
+# displacement: 鹅卵石地板08_置换_1K.jpg（MTL 无标准槽位，引擎导入后手动接入）

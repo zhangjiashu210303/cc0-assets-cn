@@ -1,0 +1,12 @@
+# 缟玛瑙007 通用材质（OBJ/MTL，任意引擎可读）
+newmtl 缟玛瑙007
+Ka 1.000 1.000 1.000
+Kd 1.000 1.000 1.000
+Ks 0.000 0.000 0.000
+d 1.0
+illum 2
+map_Kd 缟玛瑙007_漫反射_1K.jpg
+norm 缟玛瑙007_法线GL_1K.jpg
+map_Bump -bm 1.000 缟玛瑙007_法线GL_1K.jpg
+# roughness: 缟玛瑙007_粗糙度_1K.jpg（MTL 无标准槽位，引擎导入后手动接入）
+# displacement: 缟玛瑙007_置换_1K.jpg（MTL 无标准槽位，引擎导入后手动接入）

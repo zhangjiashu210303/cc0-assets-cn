@@ -1,0 +1,12 @@
+# 黏土006 通用材质（OBJ/MTL，任意引擎可读）
+newmtl 黏土006
+Ka 1.000 1.000 1.000
+Kd 1.000 1.000 1.000
+Ks 0.000 0.000 0.000
+d 1.0
+illum 2
+map_Kd 黏土006_漫反射_1K.jpg
+norm 黏土006_法线GL_1K.jpg
+map_Bump -bm 1.000 黏土006_法线GL_1K.jpg
+# roughness: 黏土006_粗糙度_1K.jpg（MTL 无标准槽位，引擎导入后手动接入）
+# displacement: 黏土006_置换_1K.jpg（MTL 无标准槽位，引擎导入后手动接入）
