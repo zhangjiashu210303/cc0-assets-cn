@@ -1,0 +1,13 @@
+# 钢筋加固混凝土 通用材质（OBJ/MTL，任意引擎可读）
+newmtl 钢筋加固混凝土
+Ka 1.000 1.000 1.000
+Kd 1.000 1.000 1.000
+Ks 0.000 0.000 0.000
+d 1.0
+illum 2
+map_Kd 钢筋加固混凝土_漫反射_1K.jpg
+norm 钢筋加固混凝土_法线GL_1K.jpg
+map_Bump -bm 1.000 钢筋加固混凝土_法线GL_1K.jpg
+map_Ka 钢筋加固混凝土_环境光遮蔽_1K.jpg
+# roughness: 钢筋加固混凝土_粗糙度_1K.jpg（MTL 无标准槽位，引擎导入后手动接入）
+# displacement: 钢筋加固混凝土_置换_1K.jpg（MTL 无标准槽位，引擎导入后手动接入）

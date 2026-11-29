@@ -1,0 +1,12 @@
+# 书图案 通用材质（OBJ/MTL，任意引擎可读）
+newmtl 书图案
+Ka 1.000 1.000 1.000
+Kd 1.000 1.000 1.000
+Ks 0.000 0.000 0.000
+d 1.0
+illum 2
+norm 书图案_法线GL_1K.jpg
+map_Bump -bm 1.000 书图案_法线GL_1K.jpg
+map_Ka 书图案_环境光遮蔽_1K.jpg
+# roughness: 书图案_粗糙度_1K.jpg（MTL 无标准槽位，引擎导入后手动接入）
+# displacement: 书图案_置换_1K.jpg（MTL 无标准槽位，引擎导入后手动接入）
