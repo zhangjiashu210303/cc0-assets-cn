@@ -1,0 +1,12 @@
+# 瓷砖055 通用材质（OBJ/MTL，任意引擎可读）
+newmtl 瓷砖055
+Ka 1.000 1.000 1.000
+Kd 1.000 1.000 1.000
+Ks 0.000 0.000 0.000
+d 1.0
+illum 2
+map_Kd 瓷砖055_漫反射_1K.jpg
+norm 瓷砖055_法线GL_1K.jpg
+map_Bump -bm 1.000 瓷砖055_法线GL_1K.jpg
+# roughness: 瓷砖055_粗糙度_1K.jpg（MTL 无标准槽位，引擎导入后手动接入）
+# displacement: 瓷砖055_置换_1K.jpg（MTL 无标准槽位，引擎导入后手动接入）

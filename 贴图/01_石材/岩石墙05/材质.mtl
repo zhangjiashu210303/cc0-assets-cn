@@ -1,0 +1,13 @@
+# 岩石墙05 通用材质（OBJ/MTL，任意引擎可读）
+newmtl 岩石墙05
+Ka 1.000 1.000 1.000
+Kd 1.000 1.000 1.000
+Ks 0.000 0.000 0.000
+d 1.0
+illum 2
+map_Kd 岩石墙05_漫反射_1K.jpg
+norm 岩石墙05_法线GL_1K.jpg
+map_Bump -bm 1.000 岩石墙05_法线GL_1K.jpg
+map_Ka 岩石墙05_环境光遮蔽_1K.jpg
+# roughness: 岩石墙05_粗糙度_1K.jpg（MTL 无标准槽位，引擎导入后手动接入）
+# displacement: 岩石墙05_置换_1K.jpg（MTL 无标准槽位，引擎导入后手动接入）
