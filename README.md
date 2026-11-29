@@ -128,7 +128,7 @@
 
 ```bash
 # 只要石材和木材贴图
-git clone --filter=blob:none --sparse https://github.com/zhangjiashu210303/pbr-textures-cn.git
+git clone --filter=blob:none --sparse https://github.com/zhangjiashu210303/cc0-assets-cn.git
 cd pbr-textures-cn
 git sparse-checkout set 贴图/01_石材 贴图/04_木材
 
