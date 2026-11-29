@@ -1,0 +1,13 @@
+# 日式石材墙 通用材质（OBJ/MTL，任意引擎可读）
+newmtl 日式石材墙
+Ka 1.000 1.000 1.000
+Kd 1.000 1.000 1.000
+Ks 0.000 0.000 0.000
+d 1.0
+illum 2
+map_Kd 日式石材墙_漫反射_1K.jpg
+norm 日式石材墙_法线GL_1K.jpg
+map_Bump -bm 1.000 日式石材墙_法线GL_1K.jpg
+map_Ka 日式石材墙_环境光遮蔽_1K.jpg
+# roughness: 日式石材墙_粗糙度_1K.jpg（MTL 无标准槽位，引擎导入后手动接入）
+# displacement: 日式石材墙_置换_1K.jpg（MTL 无标准槽位，引擎导入后手动接入）

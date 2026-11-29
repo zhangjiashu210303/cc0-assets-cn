@@ -1,0 +1,12 @@
+# 小瓷砖02 通用材质（OBJ/MTL，任意引擎可读）
+newmtl 小瓷砖02
+Ka 1.000 1.000 1.000
+Kd 1.000 1.000 1.000
+Ks 0.000 0.000 0.000
+d 1.0
+illum 2
+map_Kd 小瓷砖02_漫反射_1K.jpg
+norm 小瓷砖02_法线GL_1K.jpg
+map_Bump -bm 1.000 小瓷砖02_法线GL_1K.jpg
+# roughness: 小瓷砖02_粗糙度_1K.jpg（MTL 无标准槽位，引擎导入后手动接入）
+# displacement: 小瓷砖02_置换_1K.jpg（MTL 无标准槽位，引擎导入后手动接入）
