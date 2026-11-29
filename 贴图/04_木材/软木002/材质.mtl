@@ -1,0 +1,12 @@
+# 软木002 通用材质（OBJ/MTL，任意引擎可读）
+newmtl 软木002
+Ka 1.000 1.000 1.000
+Kd 1.000 1.000 1.000
+Ks 0.000 0.000 0.000
+d 1.0
+illum 2
+map_Kd 软木002_漫反射_1K.jpg
+norm 软木002_法线GL_1K.jpg
+map_Bump -bm 1.000 软木002_法线GL_1K.jpg
+# roughness: 软木002_粗糙度_1K.jpg（MTL 无标准槽位，引擎导入后手动接入）
+# displacement: 软木002_置换_1K.jpg（MTL 无标准槽位，引擎导入后手动接入）

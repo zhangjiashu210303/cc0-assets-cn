@@ -1,0 +1,13 @@
+# 开裂混凝土02 通用材质（OBJ/MTL，任意引擎可读）
+newmtl 开裂混凝土02
+Ka 1.000 1.000 1.000
+Kd 1.000 1.000 1.000
+Ks 0.000 0.000 0.000
+d 1.0
+illum 2
+map_Kd 开裂混凝土02_漫反射_1K.jpg
+norm 开裂混凝土02_法线GL_1K.jpg
+map_Bump -bm 1.000 开裂混凝土02_法线GL_1K.jpg
+map_Ka 开裂混凝土02_环境光遮蔽_1K.jpg
+# roughness: 开裂混凝土02_粗糙度_1K.jpg（MTL 无标准槽位，引擎导入后手动接入）
+# displacement: 开裂混凝土02_置换_1K.jpg（MTL 无标准槽位，引擎导入后手动接入）
